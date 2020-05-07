@@ -11,7 +11,7 @@ Putting sush in /usr/bin
 Step one: ``sudo mv /home/username/sush/sush /usr/bin``
 Step two: run sush!
 
-Executing sush:
+Installing ruby:
 To execute sush you need to install Ruby.
 For ubuntu:
 ``sudo apt install Ruby``
